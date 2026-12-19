@@ -190,5 +190,77 @@
         "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/avocado.png",
         "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/avocado.zip",
         "isPremium": true
-    }
+    },
+            {
+        "id": "Alines_ios",
+        "name": "Alines Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/Alines.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/Alines.zip",
+        "isPremium": true
+    },
+     {
+        "id": "Car_ios",
+        "name": "Car Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/Car.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/Car.zip",
+        "isPremium": true
+    },
+     {
+        "id": "Eaian_ios",
+        "name": "Eaian Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/Eaian.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/Eaian.zip",
+        "isPremium": true
+    },
+     {
+        "id": "Geld_ios",
+        "name": "Geld Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/Geld.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/Geld.zip",
+        "isPremium": true
+    },
+     {
+        "id": "Home_ios",
+        "name": "Home Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/Home.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/Home.zip",
+        "isPremium": true
+    },
+     {
+        "id": "Ice_ios",
+        "name": "Ice Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/Ice.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/Ice.zip",
+        "isPremium": true
+    },
+     {
+        "id": "Lines_ios",
+        "name": "Lines Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/Lines.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/Lines.zip",
+        "isPremium": true
+    },
+     {
+        "id": "Red_ios",
+        "name": "Red Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/Red.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/Red.zip",
+        "isPremium": true
+    },
+     {
+        "id": "Sonik_ios",
+        "name": "Sonik Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/Sonik.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/Sonik.zip",
+        "isPremium": true
+    },
 ]
