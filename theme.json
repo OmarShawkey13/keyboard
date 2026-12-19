@@ -1,13 +1,5 @@
 [
     {
-        "id": "classic_light_ios_17",
-        "name": "Classic light ios 17",
-        "author": "Omar Shawkey",
-        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/classic_light_ios_17.png",
-        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/classic_light_ios_17.zip",
-        "isPremium": true
-    },
-    {
         "id": "classic_dark_ios_17",
         "name": "Classic dark ios 17",
         "author": "Omar Shawkey",
@@ -21,6 +13,14 @@
         "author": "Omar Shawkey",
         "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/rose_glow.png",
         "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/rose_glow.zip",
+        "isPremium": true
+    },
+        {
+        "id": "Water_ios",
+        "name": "Water Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/Water.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/Water.zip",
         "isPremium": true
     },
     {
