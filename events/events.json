@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "killSwitch": false,
+  "minAppVersionCode": 20261226,
+  "pollIntervalHours": 12,
+  "events": [
+    {
+      "id": "christmas",
+      "enabled": true,
+      "forceActive": false,
+      "priority": 100,
+      "startDate": "2026-12-20",
+      "endDate": "2027-01-03",
+      "iconVariant": "christmas",
+      "themeStoreTag": "christmas",
+      "effect": {
+        "type": "snow",
+        "maxParticles": 26,
+        "intensity": 0.85,
+        "windDrift": 0.35,
+        "topGlowEnabled": true,
+        "accentHex": "#7DD3FC",
+        "secondaryHex": "#FFFFFF"
+      }
+    },
+    {
+      "id": "halloween",
+      "enabled": true,
+      "forceActive": false,
+      "priority": 90,
+      "startDate": "2027-10-25",
+      "endDate": "2027-11-02",
+      "iconVariant": "halloween",
+      "themeStoreTag": "halloween",
+      "effect": {
+        "type": "halloween_embers",
+        "maxParticles": 18,
+        "intensity": 0.75,
+        "windDrift": 0.22,
+        "topGlowEnabled": true,
+        "accentHex": "#FF7A00",
+        "secondaryHex": "#A855F7"
+      }
+    },
+    {
+      "id": "ramadan",
+      "enabled": true,
+      "forceActive": false,
+      "priority": 110,
+      "startDate": "2027-02-07",
+      "endDate": "2027-03-08",
+      "countryOverrides": {
+        "MA": { "startDate": "2027-02-08", "endDate": "2027-03-09" },
+        "PK": { "startDate": "2027-02-08", "endDate": "2027-03-09" }
+      },
+      "iconVariant": "ramadan",
+      "themeStoreTag": "ramadan",
+      "effect": {
+        "type": "ramadan_lantern_glow",
+        "maxParticles": 20,
+        "intensity": 0.80,
+        "windDrift": 0.12,
+        "topGlowEnabled": true,
+        "accentHex": "#F5C451",
+        "secondaryHex": "#10B981"
+      }
+    },
+    {
+      "id": "eid",
+      "enabled": true,
+      "forceActive": false,
+      "priority": 120,
+      "startDate": "2027-03-09",
+      "endDate": "2027-03-14",
+      "countryOverrides": {
+        "MA": { "startDate": "2027-03-10", "endDate": "2027-03-15" }
+      },
+      "iconVariant": "eid",
+      "themeStoreTag": "eid",
+      "effect": {
+        "type": "eid_confetti_sparkle",
+        "maxParticles": 24,
+        "intensity": 0.85,
+        "windDrift": 0.18,
+        "topGlowEnabled": true,
+        "accentHex": "#FBBF24",
+        "secondaryHex": "#38BDF8"
+      },
+      "bannerOverride": {}
+    }
+  ]
+}
