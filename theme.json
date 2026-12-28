@@ -1,5 +1,53 @@
 [
     {
+        "id": "christmas_snowman_liquid_glass",
+        "name": "Christmas Snowman Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/christmas_snowman_liquid_glass.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/christmas_snowman_liquid_glass.zip",
+        "isPremium": true
+    },
+    {
+        "id": "christmas_night_liquid_glass",
+        "name": "Christmas Night Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/christmas_night_liquid_glass.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/christmas_night_liquid_glass.zip",
+        "isPremium": true
+    },
+    {
+        "id": "christmas_snowfall_liquid_glass",
+        "name": "Christmas Snowfall Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/christmas_snowfall_liquid_glass.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/christmas_snowfall_liquid_glass.zip",
+        "isPremium": true
+    },
+    {
+        "id": "pink_christmas_tree_liquid_glass",
+        "name": "Pink Christmas Tree Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/pink_christmas_tree_liquid_glass.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/pink_christmas_tree_liquid_glass.zip",
+        "isPremium": true
+    },
+    {
+        "id": "black_ice_liquid_glass",
+        "name": "Black Ice Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/black_ice_liquid_glass.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/black_ice_liquid_glass.zip",
+        "isPremium": true
+    },
+    {
+        "id": "neon_moon_liquid_glass",
+        "name": "Neon Moon Liquid Glass",
+        "author": "Elsayed Khater",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/neon_moon_liquid_glass.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/neon_moon_liquid_glass.zip",
+        "isPremium": true
+    },
+    {
         "id": "Water_ios",
         "name": "Water Liquid Glass",
         "author": "Elsayed Khater",
