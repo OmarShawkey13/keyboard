@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1"/>
-<meta name="description" content="RCKeyboard Privacy Policy — transparent, comprehensive disclosure of how RCKeyboard handles typing, Smart Next-Word, encrypted clipboard, Sticker Studio, 28 language packs, seasonal events, online translation, ads, Premium subscriptions, and open-source language licenses."/>
+<meta name="description" content="RCKeyboard Privacy Policy — transparent, comprehensive disclosure of how RCKeyboard handles typing, Smart Next-Word, encrypted clipboard, Sticker Studio, voice typing, 29 language packs, seasonal events, online translation, ads, Premium subscriptions, and open-source language licenses."/>
 <meta name="color-scheme" content="light dark"/>
 <title>Privacy Policy · RCKeyboard</title>
 <style>
@@ -478,6 +478,13 @@ tr:last-child td{border-bottom:none}
   .section h2{font-size:19px}
   .lang-switch button{min-width:72px;padding:6px 11px;font-size:12.5px}
 }
+.license{margin-top:14px}
+.license summary{cursor:pointer;font-weight:600;color:var(--text)}
+.license pre{
+  margin-top:10px;padding:14px 16px;max-height:260px;overflow:auto;
+  white-space:pre-wrap;overflow-wrap:anywhere;font-size:12px;line-height:1.55;
+  background:var(--surface-subtle);border:1px solid var(--line);border-radius:12px;color:var(--muted);
+}
 @media print{
   body{background:#fff;color:#000}
   .topbar,.toc,.progress,.top-btn{display:none!important}
@@ -508,10 +515,10 @@ tr:last-child td{border-bottom:none}
   <div class="hero">
     <div class="eyebrow" id="hero-eyebrow">Privacy · Security · Transparency</div>
     <h1 id="hero-title">Privacy Policy</h1>
-    <p id="hero-subtitle">A complete, plain-language explanation of how RCKeyboard handles your typing, Smart Next-Word predictions, encrypted clipboard, customization, 28 language packs, seasonal events, online translation, ads, subscriptions, and open-source data licenses.</p>
+    <p id="hero-subtitle">A complete, plain-language explanation of how RCKeyboard handles your typing, Smart Next-Word predictions, encrypted clipboard, customization, 29 language packs, voice typing, seasonal events, online translation, ads, subscriptions, and open-source data licenses.</p>
     <div class="meta">
-      <span class="pill"><span class="pill-dot" aria-hidden="true"></span><span id="updated-pill">Updated December 29, 2026</span></span>
-      <span class="pill">RCKeyboard 5.5.1 (20261228)</span>
+      <span class="pill"><span class="pill-dot" aria-hidden="true"></span><span id="updated-pill">Updated December 30, 2026</span></span>
+      <span class="pill">RCKeyboard 5.5.2 (20261230)</span>
       <span class="pill">Android · rc.keyboard</span>
     </div>
   </div>
@@ -530,7 +537,7 @@ tr:last-child td{border-bottom:none}
     <div class="card-hi">
       <div class="badge-icon" aria-hidden="true">🌐</div>
       <strong id="h3-title">Optional online features</strong>
-      <span id="h3-copy">Translation, theme/language downloads, seasonal config, and Play Billing connect over HTTPS only.</span>
+      <span id="h3-copy">Voice typing uses your phone’s speech service. Translation, downloads, seasonal config, and Play Billing use HTTPS only.</span>
     </div>
     <div class="card-hi">
       <div class="badge-icon" aria-hidden="true">🛡️</div>
@@ -546,37 +553,38 @@ tr:last-child td{border-bottom:none}
         <div class="toc-title">On this page</div>
         <a href="#en-overview">01. Overview &amp; scope</a>
         <a href="#en-summary">02. Data summary table</a>
-        <a href="#en-typing">03. Typing, Smart Next-Word &amp; 28 languages</a>
+        <a href="#en-typing">03. Typing, Smart Next-Word &amp; 29 languages</a>
         <a href="#en-clipboard">04. Encrypted clipboard &amp; shortcuts</a>
         <a href="#en-media">05. Sticker Studio, themes &amp; Liquid Glass</a>
         <a href="#en-downloads">06. Downloads &amp; language packs</a>
         <a href="#en-seasonal">07. Seasonal events &amp; dynamic app icon</a>
         <a href="#en-translation">08. Online translation disclosure</a>
-        <a href="#en-ads">09. Advertising (Settings &amp; Theme Store)</a>
-        <a href="#en-premium">10. Premium, Play Billing &amp; updates</a>
-        <a href="#en-system">11. Spell checker, voice &amp; external apps</a>
-        <a href="#en-permissions">12. Android permissions &amp; architecture</a>
-        <a href="#en-sharing">13. Third-party services &amp; recipients</a>
-        <a href="#en-security">14. Encryption, retention &amp; security</a>
-        <a href="#en-controls">15. Your controls &amp; deletion requests</a>
-        <a href="#en-children">16. Children &amp; sensitive data</a>
-        <a href="#en-changes">17. Policy updates &amp; Data safety</a>
-        <a href="#en-licenses">18. Language data &amp; open-source licenses</a>
-        <a href="#en-contact">19. Developer &amp; contact</a>
+        <a href="#en-voice">09. Voice typing &amp; microphone</a>
+        <a href="#en-ads">10. Advertising (Settings &amp; Theme Store)</a>
+        <a href="#en-premium">11. Premium, Play Billing &amp; updates</a>
+        <a href="#en-system">12. Spell checker, speech service &amp; external apps</a>
+        <a href="#en-permissions">13. Android permissions &amp; architecture</a>
+        <a href="#en-sharing">14. Third-party services &amp; recipients</a>
+        <a href="#en-security">15. Encryption, retention &amp; security</a>
+        <a href="#en-controls">16. Your controls &amp; deletion requests</a>
+        <a href="#en-children">17. Children &amp; sensitive data</a>
+        <a href="#en-changes">18. Policy updates &amp; Data safety</a>
+        <a href="#en-licenses">19. Language data &amp; open-source licenses</a>
+        <a href="#en-contact">20. Developer &amp; contact</a>
       </nav>
 
       <main class="sections">
         <section class="section" id="en-overview">
-          <div class="kicker">01 / 19</div>
+          <div class="kicker">01 / 20</div>
           <h2>Overview &amp; scope</h2>
           <p>This Privacy Policy explains how <strong>RCKeyboard</strong> (Android package <code>rc.keyboard</code>), developed and published by <strong>Omar Shawkey</strong>, collects, processes, stores, and shares information when you use the keyboard input method (IME), its companion settings screens, customization studios, downloadable resources, and connected third-party services.</p>
-          <p>RCKeyboard is engineered as a <strong>local-first keyboard</strong>: keystrokes, multilingual composition, Smart Next-Word predictions, autocorrection, swipe typing, inline math evaluation, clipboard history, text shortcuts, and custom themes run on your device. <strong>However, RCKeyboard is not completely offline:</strong> optional online translation, remote content downloads (themes, emoji fonts, language packs, seasonal event schedules), advertising inside the companion app, Google Play Billing, and optional system services transmit data outside your device as detailed below.</p>
-          <div class="callout good"><strong>No third-party analytics or crash SDKs:</strong> RCKeyboard does not integrate Firebase Analytics, Crashlytics, Facebook SDK, or automated keystroke/telemetry upload services.</div>
-          <p>This policy reflects <strong>RCKeyboard 5.5.1 (version code 20261228)</strong> and applies across Android 7.0 (API 24) through Android 17 (API 37).</p>
+          <p>RCKeyboard is engineered as a <strong>local-first keyboard</strong>: keystrokes, multilingual composition, Smart Next-Word predictions, autocorrection, swipe typing, inline math evaluation, clipboard history, text shortcuts, and custom themes run on your device. <strong>However, RCKeyboard is not completely offline:</strong> optional online translation, optional voice typing through your phone's speech service, remote content downloads (themes, emoji fonts, language packs, seasonal event schedules), advertising inside the companion app, Google Play Billing, and optional system services transmit data outside your device as detailed below.</p>
+          <div class="callout good"><strong>No third-party analytics or crash-reporting SDKs:</strong> RCKeyboard does not integrate Firebase Analytics, Crashlytics, the Facebook SDK, or any service that uploads keystrokes or telemetry automatically. (The Google Mobile Ads SDK described below collects its own ad diagnostics.)</div>
+          <p>This policy reflects <strong>RCKeyboard 5.5.2 (version code 20261230)</strong> and applies across Android 7.0 (API 24) through Android 17 (API 37).</p>
         </section>
 
         <section class="section" id="en-summary">
-          <div class="kicker">02 / 19</div>
+          <div class="kicker">02 / 20</div>
           <h2>Data summary table</h2>
           <div class="table-wrap">
             <table>
@@ -605,9 +613,14 @@ tr:last-child td{border-bottom:none}
                   <td>Processed locally (including on-device ML Kit background removal). Shared externally only when you explicitly insert or export them.</td>
                 </tr>
                 <tr>
+                  <td>Voice typing (your speech and the recognized text)</td>
+                  <td>Only after you tap the microphone key and allow the microphone permission</td>
+                  <td>Your phone's speech-recognition service (for example, Speech Services by Google) listens and returns text, which RCKeyboard types into the current field. That service may process audio online under its own policy. RCKeyboard does not receive, store, or upload the audio.</td>
+                </tr>
+                <tr>
                   <td>Translation text (may contain personal data you enter)</td>
-                  <td>Only when you explicitly tap Translate</td>
-                  <td>Sent over HTTPS to Google Translate endpoints (and MyMemory fallback for eligible short text) solely to return your translation.</td>
+                  <td>Only while the translation bar is open; text you type in it is translated automatically after a short pause</td>
+                  <td>Sent over HTTPS to Google Translate endpoints solely to return your translation.</td>
                 </tr>
                 <tr>
                   <td>Ad &amp; device/network signals (IP, Ad ID, interactions, diagnostics)</td>
@@ -625,6 +638,11 @@ tr:last-child td{border-bottom:none}
                   <td>Handled via Google Play Billing. Card numbers and payment credentials are never seen by RCKeyboard.</td>
                 </tr>
                 <tr>
+                  <td>Native crash details (Android 12 and later)</td>
+                  <td>If the app stopped because of a low-level system error</td>
+                  <td>The error type, its short system message, time, app version, and running time are kept in a small on-device file (up to 10 entries, excluded from backups). They leave your device only if you send them yourself in a support email.</td>
+                </tr>
+                <tr>
                   <td>Support emails</td>
                   <td>Only if you email the developer</td>
                   <td>Used solely to reply to your inquiry or troubleshoot the issue you report.</td>
@@ -635,23 +653,23 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="en-typing">
-          <div class="kicker">03 / 19</div>
-          <h2>Typing, Smart Next-Word &amp; 28 languages</h2>
-          <p>RCKeyboard supports <strong>28 languages and scripts</strong> completely on-device, including dedicated composition engines for Chinese Pinyin, Vietnamese Telex, Korean Hangul, Thai, Khmer, Myanmar, Georgian, Persian (with ZWNJ), Sorani Kurdish, Arabic variants, Cyrillic, Indic, and Latin scripts:</p>
+          <div class="kicker">03 / 20</div>
+          <h2>Typing, Smart Next-Word &amp; 29 languages</h2>
+          <p>RCKeyboard supports <strong>29 languages and scripts</strong> completely on-device, including dedicated composition engines for Japanese (romaji to kana and kanji), Chinese Pinyin, Vietnamese Telex, Korean Hangul, Thai, Khmer, Myanmar, Georgian, Persian (with ZWNJ), Sorani Kurdish, Arabic variants, Cyrillic, Indic, and Latin scripts:</p>
           <div class="tag-list" aria-label="Supported languages">
-            <span class="tag">Arabic</span><span class="tag">Bengali</span><span class="tag">Chinese (Pinyin)</span><span class="tag">Dutch</span><span class="tag">English</span><span class="tag">Filipino</span><span class="tag">French</span><span class="tag">Georgian</span><span class="tag">German</span><span class="tag">Hindi</span><span class="tag">Indonesian</span><span class="tag">Italian</span><span class="tag">Khmer</span><span class="tag">Korean</span><span class="tag">Kurdish (Sorani)</span><span class="tag">Malay</span><span class="tag">Myanmar</span><span class="tag">Persian</span><span class="tag">Polish</span><span class="tag">Portuguese</span><span class="tag">Portuguese (BR)</span><span class="tag">Russian</span><span class="tag">Spanish</span><span class="tag">Tajik</span><span class="tag">Thai</span><span class="tag">Turkish</span><span class="tag">Ukrainian</span><span class="tag">Vietnamese (Telex)</span>
+            <span class="tag">Arabic</span><span class="tag">Bengali</span><span class="tag">Chinese (Pinyin)</span><span class="tag">Dutch</span><span class="tag">English</span><span class="tag">Filipino</span><span class="tag">French</span><span class="tag">Georgian</span><span class="tag">German</span><span class="tag">Hindi</span><span class="tag">Indonesian</span><span class="tag">Italian</span><span class="tag">Japanese</span><span class="tag">Khmer</span><span class="tag">Korean</span><span class="tag">Kurdish (Sorani)</span><span class="tag">Malay</span><span class="tag">Myanmar</span><span class="tag">Persian</span><span class="tag">Polish</span><span class="tag">Portuguese</span><span class="tag">Portuguese (BR)</span><span class="tag">Russian</span><span class="tag">Spanish</span><span class="tag">Tajik</span><span class="tag">Thai</span><span class="tag">Turkish</span><span class="tag">Ukrainian</span><span class="tag">Vietnamese (Telex)</span>
           </div>
           <ul>
             <li><strong>On-device Smart Next-Word &amp; autocorrection:</strong> Combines compact pre-trained static language models (<code>ngrams.bin</code>) with words and phrases you type locally. To keep predictions contextually relevant across different apps, RCKeyboard associates learned suggestion pairs with the active app's package identifier (<code>packageName</code>) inside your local encrypted database. This table is bounded (automatically trimmed) and never leaves your device.</li>
             <li><strong>Permanent suppression of deleted words:</strong> Long-pressing any suggestion and confirming removal deletes it from your local database and permanently suppresses it from static suggestions on your device unless you intentionally type it again.</li>
             <li><strong>Swipe typing, inline math &amp; emoji search:</strong> Gesture typing, inline expression evaluation (e.g., <code>5+5=</code>), native multilingual emoji suggestions, and spacebar cursor trackpad all execute purely in local device memory.</li>
-            <li><strong>Sensitive fields &amp; Incognito mode:</strong> RCKeyboard suppresses personalized learning and clipboard sync in password fields, credit-card/sensitive input types, incognito keyboard mode, and any editor requesting Android's <code>IME_FLAG_NO_PERSONALIZED_LEARNING</code>. Words containing email addresses or 4+ consecutive digits are automatically excluded from learning.</li>
+            <li><strong>Sensitive fields &amp; Incognito mode:</strong> RCKeyboard suppresses personalized learning and clipboard sync in password fields, credit-card/sensitive input types, incognito keyboard mode, and any editor requesting Android's <code>IME_FLAG_NO_PERSONALIZED_LEARNING</code>. Words that contain digits, email addresses, or web links are never learned.</li>
           </ul>
           <p><strong>We never log, collect, sell, or transmit your keystroke history to developer servers.</strong></p>
         </section>
 
         <section class="section" id="en-clipboard">
-          <div class="kicker">04 / 19</div>
+          <div class="kicker">04 / 20</div>
           <h2>Encrypted clipboard &amp; text shortcuts</h2>
           <p>When Clipboard Suggestions or Clipboard History is enabled, RCKeyboard reads eligible text copied while the keyboard is active so you can paste, pin, or clear items quickly. RCKeyboard checks Android's sensitive-clip metadata (such as passwords copied from password managers on Android 13+) and skips automatic synchronization in password or private fields.</p>
           <ul>
@@ -662,7 +680,7 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="en-media">
-          <div class="kicker">05 / 19</div>
+          <div class="kicker">05 / 20</div>
           <h2>Sticker Studio, themes, Liquid Glass &amp; customization</h2>
           <p>RCKeyboard lets you personalize keyboard height and one-handed layout, key order, custom key art, Liquid Glass lighting effects, sound and haptic feedback, custom fonts, emoji packs, and ZIP themes. Selected images, fonts, custom theme presets, and sticker projects are copied into private app storage on your device.</p>
           <ul>
@@ -673,14 +691,14 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="en-downloads">
-          <div class="kicker">06 / 19</div>
+          <div class="kicker">06 / 20</div>
           <h2>Theme, emoji &amp; language-pack downloads</h2>
-          <p>Arabic (<code>ar</code>) and English (<code>en</code>) unified binary language packs (dictionary, emoji keywords, and Smart Next-Word model) are bundled directly inside the app for instant offline use. Additional language packs (for the remaining 26 languages), Theme Store catalogs, theme previews, and optional emoji fonts are fetched on demand over HTTPS from <strong>GitHub-hosted releases and repositories</strong>.</p>
+          <p>Arabic (<code>ar</code>) and English (<code>en</code>) unified binary language packs (dictionary, emoji keywords, and Smart Next-Word model) are bundled directly inside the app for instant offline use. Additional language packs (for the remaining 27 languages), Theme Store catalogs, theme previews, and optional emoji fonts are fetched on demand over HTTPS from <strong>GitHub-hosted releases and repositories</strong>.</p>
           <p>If an older cached language pack on your device lacks static next-word data, RCKeyboard may perform a one-time silent background upgrade to the newer pack format while keeping the language usable offline. Remote hosts receive standard network request metadata (IP address, request timestamp, HTTP headers) governed by GitHub's privacy policy; no personal typing data is attached to these requests.</p>
         </section>
 
         <section class="section" id="en-seasonal">
-          <div class="kicker">07 / 19</div>
+          <div class="kicker">07 / 20</div>
           <h2>Seasonal events &amp; optional dynamic app icon</h2>
           <p>RCKeyboard includes optional seasonal touches for holidays such as Christmas, Ramadan, Eid, and Halloween (subtle keyboard animations and an opt-in seasonal launcher icon).</p>
           <ul>
@@ -691,15 +709,30 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="en-translation">
-          <div class="kicker">08 / 19</div>
+          <div class="kicker">08 / 20</div>
           <h2>Online translation — important disclosure</h2>
-          <p><strong>Online translation is 100% optional and strictly user-initiated.</strong> Ordinary keyboard typing is never sent to translation servers.</p>
-          <p>When you open RCKeyboard's built-in translator and request a translation, the text you enter and your chosen source/target languages are sent over HTTPS to <strong>Google translation endpoints</strong>, with <strong>MyMemory</strong> used as a fallback for eligible shorter text if the primary endpoint fails.</p>
+          <p><strong>Online translation is optional and works only while you have the translation bar open.</strong> Ordinary keyboard typing is never sent to translation servers.</p>
+          <p>When you open RCKeyboard's built-in translator, the text you type in its input box is translated live: about half a second after you pause, or immediately when you tap the translate button, the text and your chosen languages are sent over HTTPS to <strong>Google translation endpoints</strong>. The translation is then written into the field you are using.</p>
+          <p>Closing the bar stops this at once and clears its text. Recent translations are kept only in memory so that repeated text is not sent again; RCKeyboard does not save them to storage. The translator is unavailable in password and payment-card fields.</p>
           <div class="callout warn"><strong>Do not translate confidential data:</strong> Any personal information you choose to type or paste into the translation box (names, emails, phone numbers, addresses, or private messages) is transmitted to the external translation provider and handled under that provider's own privacy and retention policies. Never enter passwords, banking codes, or sensitive secrets into online translation.</div>
         </section>
 
+        <section class="section" id="en-voice">
+          <div class="kicker">09 / 20</div>
+          <h2>Voice typing &amp; microphone — important disclosure</h2>
+          <p><strong>Voice typing is optional and never runs in the background.</strong> It starts only when you tap the microphone key, and Android asks for your permission the first time. RCKeyboard works fully without it.</p>
+          <ul>
+            <li><strong>Who listens:</strong> RCKeyboard asks the <strong>speech-recognition service installed on your phone</strong> to listen, for example Speech Services by Google. If the default service is unavailable, it may use another speech service installed on your phone, Android's on-device recognizer, or the system speech screen.</li>
+            <li><strong>What RCKeyboard receives:</strong> the recognized text, an approximate sound level for the wave animation, and error codes. <strong>RCKeyboard does not receive, record, store, or upload your audio</strong>, and it does not save dictated text or learn words from it.</li>
+            <li><strong>Where audio is processed:</strong> this depends on your phone's speech service and its settings. It may work on the device or <strong>send audio to its provider's servers</strong> (such as Google) under that provider's privacy policy. RCKeyboard also passes it the selected language.</li>
+            <li><strong>When it stops:</strong> when you tap the microphone again, leave the voice page, close the keyboard, switch to another field, or stay silent.</li>
+            <li><strong>Where it is blocked:</strong> voice typing does not open in password and payment-card fields.</li>
+            <li><strong>Your control:</strong> you can withdraw the microphone permission at any time in Android Settings → Apps → RCKeyboard → Permissions.</li>
+          </ul>
+        </section>
+
         <section class="section" id="en-ads">
-          <div class="kicker">09 / 19</div>
+          <div class="kicker">10 / 20</div>
           <h2>Advertising (Settings &amp; Theme Store only)</h2>
           <div class="callout good"><strong>Zero ads while typing:</strong> RCKeyboard never displays ads inside the keyboard IME window or suggestion strip.</div>
           <p>To support free development, RCKeyboard integrates the <strong>Google Mobile Ads (AdMob) SDK</strong> exclusively inside the companion app experience for free-tier users:</p>
@@ -712,54 +745,56 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="en-premium">
-          <div class="kicker">10 / 19</div>
+          <div class="kicker">11 / 20</div>
           <h2>Premium subscriptions, Google Play Billing &amp; updates</h2>
           <p>Premium plans and entitlements are processed exclusively through <strong>Google Play Billing</strong>. RCKeyboard queries Google Play for your subscription/entitlement status and product IDs to unlock ad-free usage and Premium themes. Payment instruments, card numbers, billing addresses, renewals, cancellations, and refunds are processed entirely by Google Play under Google's terms — RCKeyboard never receives your card number or CVV.</p>
           <p>RCKeyboard also uses <strong>Google Play In-App Updates</strong> (to notify you when a new release is available) and <strong>Google Play In-App Review</strong> (to let you optionally rate the app on Google Play). Both operate through Google Play services under Google's privacy policy.</p>
         </section>
 
         <section class="section" id="en-system">
-          <div class="kicker">11 / 19</div>
-          <h2>Android spell checker, voice input &amp; external apps</h2>
+          <div class="kicker">12 / 20</div>
+          <h2>Android spell checker, speech service &amp; external apps</h2>
           <ul>
             <li><strong>System spell checker fallback:</strong> When RCKeyboard's local dictionary has no confident correction, it may query Android's configured system spell-checker service for that word. Whether that system service runs locally or online depends on your device's chosen spell-check provider.</li>
-            <li><strong>Voice input (microphone key):</strong> Tapping the microphone key switches to an existing voice-input method installed on your device (such as Google Voice Typing) or opens Android's input-method switcher. <strong>RCKeyboard does not record microphone audio</strong> and does not declare the <code>RECORD_AUDIO</code> permission.</li>
+            <li><strong>Speech-recognition service:</strong> The microphone key uses the speech service on your phone, as described in <a href="#en-voice">Voice typing &amp; microphone</a>.</li>
             <li><strong>External links &amp; sharing:</strong> Opening links (Telegram channel, Google Play, email support) or sharing exported themes/stickers hands off data to the target app under its own privacy policy.</li>
           </ul>
         </section>
 
         <section class="section" id="en-permissions">
-          <div class="kicker">12 / 19</div>
+          <div class="kicker">13 / 20</div>
           <h2>Android permissions &amp; platform architecture</h2>
           <p>The permissions explicitly declared in RCKeyboard's <code>AndroidManifest.xml</code> are limited to the features described in this policy (third-party SDKs such as AdMob, WorkManager, and Play Services may merge standard library permissions during build):</p>
           <ul>
             <li><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code> — Required for optional online translation, GitHub theme/language/seasonal downloads, Google Play Billing, and AdMob ads in Settings/Store.</li>
+            <li><code>RECORD_AUDIO</code> (microphone) — Requested on first use of voice typing only, so your phone's speech service can listen for RCKeyboard. Optional, and never used in the background.</li>
             <li><code>com.google.android.gms.permission.AD_ID</code> — Allows Google Mobile Ads to access the Android Advertising ID where permitted by your device settings.</li>
             <li><code>com.android.vending.BILLING</code> — Supports Premium purchases and entitlement verification via Google Play.</li>
             <li><code>VIBRATE</code> — Provides optional tactile haptic feedback on key presses.</li>
             <li><code>BIND_INPUT_METHOD</code> (on <code>RCInputMethodService</code>) — Standard Android protection ensuring only the Android OS can bind RCKeyboard as an input method.</li>
-            <li><code>&lt;queries&gt;</code> for <code>InputMethod</code> and <code>RECOGNIZE_SPEECH</code> — Discovers available voice-typing and keyboard services for seamless switching; does not authorize audio recording.</li>
+            <li><code>&lt;queries&gt;</code> for <code>InputMethod</code>, <code>RecognitionService</code>, and <code>RECOGNIZE_SPEECH</code> — Finds the keyboards and speech services installed on your phone. This alone gives no access to the microphone.</li>
             <li><code>FileProvider</code> — Grants temporary, scoped URI access when inserting stickers or sharing theme exports.</li>
             <li><code>MY_PACKAGE_REPLACED</code> receiver (internal, non-exported) — Reconciles optional seasonal launcher icon aliases cleanly after an app update.</li>
           </ul>
-          <div class="callout"><strong>Permissions NOT requested by RCKeyboard:</strong> The app manifest does <strong>not</strong> declare <code>RECORD_AUDIO</code>, <code>READ_CONTACTS</code>, <code>GET_ACCOUNTS</code>, <code>READ_SMS</code>, <code>ACCESS_FINE_LOCATION</code>, or <code>ACCESS_COARSE_LOCATION</code>.</div>
+          <div class="callout"><strong>Permissions NOT requested by RCKeyboard:</strong> The app manifest does <strong>not</strong> declare <code>READ_CONTACTS</code>, <code>GET_ACCOUNTS</code>, <code>READ_SMS</code>, <code>ACCESS_FINE_LOCATION</code>, or <code>ACCESS_COARSE_LOCATION</code>.</div>
         </section>
 
         <section class="section" id="en-sharing">
-          <div class="kicker">13 / 19</div>
+          <div class="kicker">14 / 20</div>
           <h2>External recipients &amp; third-party services</h2>
           <p>We do <strong>not</strong> sell your typed messages, learned vocabulary, or clipboard history. External providers that may receive data when their corresponding features are used include:</p>
           <ul>
             <li><strong>Google Mobile Ads (AdMob):</strong> Ad serving, measurement, and fraud prevention inside Settings and Theme Store (free tier only).</li>
             <li><strong>Google Play Services (Billing, In-App Updates, In-App Review &amp; ML Kit):</strong> Subscription verification, app updates, reviews, and on-device ML Kit model management.</li>
-            <li><strong>Google Translate endpoints &amp; MyMemory:</strong> Only text you explicitly submit for online translation.</li>
+            <li><strong>Google Translate endpoints:</strong> Only text you type in the translation bar.</li>
             <li><strong>GitHub / GitHub Pages / jsDelivr:</strong> Static delivery of themes, emoji fonts, language packs, and seasonal event schedules (standard HTTP logs only).</li>
-            <li><strong>Device-configured voice, spell-check, mail, and share apps:</strong> Only when invoked by you.</li>
+            <li><strong>Your phone's speech-recognition service:</strong> Your speech and the selected language, only while voice typing is listening.</li>
+            <li><strong>Device-configured spell-check, mail, and share apps:</strong> The word being checked, or the content you choose to send.</li>
           </ul>
         </section>
 
         <section class="section" id="en-security">
-          <div class="kicker">14 / 19</div>
+          <div class="kicker">15 / 20</div>
           <h2>Storage, encryption, retention &amp; security</h2>
           <ul>
             <li><strong>Local encryption:</strong> RCKeyboard encrypts its local SQLite Room database (learned words, suggestion history, clipboard history, shortcuts) using <strong>SQLCipher</strong> paired with AES keys managed by <strong>Android Keystore</strong>, with an additional AES layer for clipboard records.</li>
@@ -770,10 +805,11 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="en-controls">
-          <div class="kicker">15 / 19</div>
+          <div class="kicker">16 / 20</div>
           <h2>Your choices, controls &amp; deletion requests</h2>
           <ul>
             <li><strong>In-app privacy controls:</strong> Toggle suggestions, autocorrect, emoji suggestions, clipboard history, clipboard auto-delete, seasonal animations, and seasonal app icon independently inside Settings.</li>
+            <li><strong>Microphone:</strong> Voice typing is off until you allow it. Withdraw the permission at any time in Android Settings → Apps → RCKeyboard → Permissions. Voice data held by your speech provider is managed in that provider's settings, such as your Google Account.</li>
             <li><strong>Delete individual items:</strong> Long-press any word suggestion to delete and suppress it; manage or clear learned words, shortcuts, clipboard history, and custom stickers directly in-app.</li>
             <li><strong>Advertising controls:</strong> Manage or reset your Android Advertising ID and opt out of ad personalization in Android Settings → Google → Ads (or subscribe to Premium for an ad-free experience).</li>
             <li><strong>Full local deletion:</strong> Clear RCKeyboard app storage in Android Settings or uninstall the app to wipe all locally stored data. (Files you exported manually or messages sent to third-party apps must be removed separately.)</li>
@@ -782,21 +818,21 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="en-children">
-          <div class="kicker">16 / 19</div>
+          <div class="kicker">17 / 20</div>
           <h2>Children &amp; sensitive information</h2>
-          <p>RCKeyboard is a general-purpose Android keyboard and is not directed specifically to children under 13 (or the applicable age of digital consent in your jurisdiction). Parents or guardians supervising a minor's device should review Android/Google account ad controls and avoid submitting personal, financial, medical, or confidential details to optional online translation.</p>
+          <p>RCKeyboard is a general-purpose Android keyboard and is not directed specifically to children under 13 (or the applicable age of digital consent in your jurisdiction). Parents or guardians supervising a minor's device should review Android/Google account ad controls and avoid submitting personal, financial, medical, or confidential details to optional online translation or voice typing.</p>
         </section>
 
         <section class="section" id="en-changes">
-          <div class="kicker">17 / 19</div>
+          <div class="kicker">18 / 20</div>
           <h2>Changes to this policy &amp; Google Play Data safety</h2>
           <p>We may update this Privacy Policy as RCKeyboard evolves or as SDKs, platform rules, or legal obligations change. Material updates are reflected on this page with an updated revision date and version number. RCKeyboard's Google Play Data safety form is maintained in alignment with this policy and applicable SDK disclosures.</p>
         </section>
 
         <section class="section" id="en-licenses">
-          <div class="kicker">18 / 19</div>
+          <div class="kicker">19 / 20</div>
           <h2>Language data &amp; open-source licenses</h2>
-          <p>RCKeyboard's on-device 28-language dictionaries, pre-trained Smart Next-Word models (<code>ngrams.bin</code>), and native multilingual emoji keyword annotations are built from authoritative open-licensed datasets and lexicons:</p>
+          <p>RCKeyboard's on-device 29-language dictionaries, pre-trained Smart Next-Word models (<code>ngrams.bin</code>), and native multilingual emoji keyword annotations are built from authoritative open-licensed datasets and lexicons:</p>
           <div class="table-wrap">
             <table>
               <thead>
@@ -805,7 +841,7 @@ tr:last-child td{border-bottom:none}
               <tbody>
                 <tr>
                   <td>Word frequencies &amp; contextual n-gram data</td>
-                  <td><a href="https://www.wikipedia.org/" rel="noopener noreferrer" target="_blank">Wikipedia / Wikimedia Contributors</a></td>
+                  <td><a href="https://www.wikipedia.org/" rel="noopener noreferrer" target="_blank">Wikipedia / Wikimedia Contributors</a> (including <a href="https://arz.wikipedia.org/" rel="noopener noreferrer" target="_blank">Egyptian Arabic Wikipedia</a>)</td>
                   <td><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 4.0</a></td>
                 </tr>
                 <tr>
@@ -817,6 +853,11 @@ tr:last-child td{border-bottom:none}
                   <td>Multilingual emoji keyword annotations</td>
                   <td><a href="https://github.com/unicode-org/cldr-json" rel="noopener noreferrer" target="_blank">Unicode CLDR (Unicode, Inc.)</a></td>
                   <td><a href="https://www.unicode.org/license.txt" rel="noopener noreferrer" target="_blank">Unicode License v3</a></td>
+                </tr>
+                <tr>
+                  <td>Japanese kana-to-kanji lexicon (<code>ja_kana_kanji.txt</code>)</td>
+                  <td><a href="https://github.com/google/mozc" rel="noopener noreferrer" target="_blank">Google Mozc</a></td>
+                  <td><a href="https://opensource.org/licenses/BSD-3-Clause" rel="noopener noreferrer" target="_blank">BSD-3-Clause</a></td>
                 </tr>
                 <tr>
                   <td>Thai word segmentation lexicon (<code>words_th.txt</code>)</td>
@@ -832,15 +873,43 @@ tr:last-child td{border-bottom:none}
             </table>
           </div>
           <p>In accordance with <strong>CC BY-SA 4.0</strong> ShareAlike terms, the compiled binary language packs (<code>rckeyboard-&lt;lang&gt;.pack</code>) and index metadata derived from Wikipedia frequency data are publicly distributed at <a href="https://github.com/OmarShawkey13/keyboard/releases/tag/language_packs" rel="noopener noreferrer" target="_blank">GitHub Releases (language_packs)</a>.</p>
+          <details class="license"><summary>Google Mozc license text (BSD-3-Clause)</summary><pre dir="ltr" lang="en">Copyright 2010-2026, Google Inc.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+    * Neither the name of Google Inc. nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre></details>
         </section>
 
         <section class="section" id="en-contact">
-          <div class="kicker">19 / 19</div>
+          <div class="kicker">20 / 20</div>
           <h2>Developer &amp; contact</h2>
           <p><strong>Application:</strong> RCKeyboard for Android (<code>rc.keyboard</code>)</p>
           <p><strong>Developer:</strong> Omar Shawkey</p>
           <p><strong>Privacy &amp; Support Email:</strong> <a href="mailto:omar.mohamed.flutter@gmail.com">omar.mohamed.flutter@gmail.com</a></p>
-          <p><strong>Third-party privacy references:</strong> <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Technologies</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer" target="_blank">GitHub Privacy Statement</a> · <a href="https://mymemory.translated.net/" rel="noopener noreferrer" target="_blank">MyMemory</a></p>
+          <p><strong>Third-party privacy references:</strong> <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Technologies</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer" target="_blank">GitHub Privacy Statement</a></p>
         </section>
       </main>
     </div>
@@ -853,37 +922,38 @@ tr:last-child td{border-bottom:none}
         <div class="toc-title">محتويات الصفحة</div>
         <a href="#ar-overview">01. نظرة عامة ونطاق السياسة</a>
         <a href="#ar-summary">02. ملخص البيانات وأغراضها</a>
-        <a href="#ar-typing">03. الكتابة والتوقع الذكي و28 لغة</a>
+        <a href="#ar-typing">03. الكتابة والتوقع الذكي و29 لغة</a>
         <a href="#ar-clipboard">04. الحافظة المشفّرة والاختصارات</a>
         <a href="#ar-media">05. استوديو الملصقات والثيمات وLiquid Glass</a>
         <a href="#ar-downloads">06. تنزيل الثيمات وحزم اللغات</a>
         <a href="#ar-seasonal">07. الفعاليات الموسمية والأيقونة الديناميكية</a>
         <a href="#ar-translation">08. الترجمة عبر الإنترنت — إفصاح مهم</a>
-        <a href="#ar-ads">09. الإعلانات (الإعدادات والمتجر فقط)</a>
-        <a href="#ar-premium">10. اشتراكات Premium وفوترة Google Play</a>
-        <a href="#ar-system">11. التدقيق الإملائي والصوت والتطبيقات</a>
-        <a href="#ar-permissions">12. صلاحيات Android وبنية التطبيق</a>
-        <a href="#ar-sharing">13. الجهات الخارجية والخدمات المتصلة</a>
-        <a href="#ar-security">14. التشفير والاحتفاظ والأمان</a>
-        <a href="#ar-controls">15. خياراتك وطلبات الحذف</a>
-        <a href="#ar-children">16. الأطفال والمعلومات الحساسة</a>
-        <a href="#ar-changes">17. تحديثات السياسة وأمان البيانات</a>
-        <a href="#ar-licenses">18. بيانات اللغات وتراخيص المصدر المفتوح</a>
-        <a href="#ar-contact">19. المطوّر ووسائل التواصل</a>
+        <a href="#ar-voice">09. الكتابة بالصوت والميكروفون</a>
+        <a href="#ar-ads">10. الإعلانات (الإعدادات والمتجر فقط)</a>
+        <a href="#ar-premium">11. اشتراكات Premium وفوترة Google Play</a>
+        <a href="#ar-system">12. مدقق الإملاء وخدمة الكلام والتطبيقات</a>
+        <a href="#ar-permissions">13. صلاحيات Android وبنية التطبيق</a>
+        <a href="#ar-sharing">14. الجهات الخارجية والخدمات المتصلة</a>
+        <a href="#ar-security">15. التشفير والاحتفاظ والأمان</a>
+        <a href="#ar-controls">16. خياراتك وطلبات الحذف</a>
+        <a href="#ar-children">17. الأطفال والمعلومات الحساسة</a>
+        <a href="#ar-changes">18. تحديثات السياسة وأمان البيانات</a>
+        <a href="#ar-licenses">19. بيانات اللغات وتراخيص المصدر المفتوح</a>
+        <a href="#ar-contact">20. المطوّر ووسائل التواصل</a>
       </nav>
 
       <main class="sections">
         <section class="section" id="ar-overview">
-          <div class="kicker">01 / 19</div>
+          <div class="kicker">01 / 20</div>
           <h2>نظرة عامة ونطاق السياسة</h2>
           <p>توضح سياسة الخصوصية هذه بشفافية كاملة كيفية تعامل تطبيق <strong>RCKeyboard</strong> (اسم الحزمة <code>rc.keyboard</code>)، الذي يطوّره وينشره <strong>Omar Shawkey</strong>، مع المعلومات عند استخدام لوحة المفاتيح (IME) وشاشات الإعدادات واستوديو التخصيص وحزم اللغات والخدمات المتصلة بالإنترنت.</p>
           <p>صُمم RCKeyboard كـ <strong>لوحة مفاتيح محلية بالأساس</strong>: تعمل الكتابة اليومية ومحركات اللغات والتوقع الذكي للكلمة التالية (Smart Next-Word) والتصحيح التلقائي والكتابة بالسحب والحساب الرياضي الفوري وسجل الحافظة والاختصارات والثيمات مباشرةً على جهازك. <strong>ومع ذلك، ليس التطبيق منفصلاً عن الإنترنت بالكامل:</strong> فالترجمة الاختيارية، وتنزيل الثيمات وخطوط الإيموجي وحزم اللغات وجدول الفعاليات الموسمية، والإعلانات داخل تطبيق الإعدادات والمتجر، وفوترة Google Play تنقل بيانات محددة كما هو موضح أدناه.</p>
           <div class="callout good"><strong>بدون مكتبات تتبّع أو تقارير أعطال خارجية:</strong> لا يتضمن RCKeyboard مكتبات Firebase Analytics أو Crashlytics أو Facebook SDK، ولا يرفع سجل ضغطات مفاتيحك إلى أي خادم.</div>
-          <p>تغطي هذه السياسة الإصدار <strong>RCKeyboard 5.5.1 (رمز الإصدار 20261228)</strong> وتنطبق على أجهزة Android 7.0 (API 24) حتى Android 17 (API 37).</p>
+          <p>تغطي هذه السياسة الإصدار <strong>RCKeyboard 5.5.2 (رمز الإصدار 20261230)</strong> وتنطبق على أجهزة Android 7.0 (API 24) حتى Android 17 (API 37).</p>
         </section>
 
         <section class="section" id="ar-summary">
-          <div class="kicker">02 / 19</div>
+          <div class="kicker">02 / 20</div>
           <h2>ملخص البيانات وأغراض استخدامها</h2>
           <div class="table-wrap">
             <table>
@@ -912,9 +982,14 @@ tr:last-child td{border-bottom:none}
                   <td>تُعالج محلياً (بما في ذلك إزالة الخلفية على الجهاز عبر ML Kit)، ولا تُشارك إلا مع التطبيق الذي تختار الإرسال إليه.</td>
                 </tr>
                 <tr>
+                  <td>الكتابة بالصوت (كلامك والنص الناتج عنه)</td>
+                  <td>فقط بعد الضغط على زر الميكروفون والسماح بصلاحية الميكروفون</td>
+                  <td>تستمع خدمة التعرّف على الكلام في هاتفك (مثل Speech Services by Google) وتعيد نصًا يكتبه RCKeyboard في الخانة الحالية. وقد تعالج تلك الخدمة الصوت عبر الإنترنت وفق سياستها. لا يستلم RCKeyboard الصوت ولا يخزّنه ولا يرفعه.</td>
+                </tr>
+                <tr>
                   <td>نصوص الترجمة (قد تحتوي بيانات شخصية تدخلها بنفسك)</td>
-                  <td>فقط عند الضغط الصريح على «ترجمة»</td>
-                  <td>تُرسل عبر HTTPS إلى خدمات ترجمة Google (وMyMemory كبديل احتياطي للنصوص القصيرة) لغرض إرجاع الترجمة فقط.</td>
+                  <td>فقط أثناء فتح شريط الترجمة، ويُترجم ما تكتبه فيه تلقائيًا بعد توقف قصير</td>
+                  <td>تُرسل عبر HTTPS إلى خدمات ترجمة Google لغرض إرجاع الترجمة فقط.</td>
                 </tr>
                 <tr>
                   <td>بيانات الإعلانات والشبكة (IP، معرّف الإعلانات، التفاعلات، التشخيص)</td>
@@ -932,6 +1007,11 @@ tr:last-child td{border-bottom:none}
                   <td>تُدار عبر Google Play Billing؛ ولا يطّلع RCKeyboard مطلقاً على رقم البطاقة أو رمز CVV.</td>
                 </tr>
                 <tr>
+                  <td>تفاصيل الأعطال الداخلية (Android 12 والأحدث)</td>
+                  <td>إذا توقف التطبيق بسبب خطأ منخفض المستوى في النظام</td>
+                  <td>يُحفظ نوع الخطأ ورسالته القصيرة من النظام ووقته وإصدار التطبيق ومدة عمله في ملف صغير على جهازك (10 سجلات كحد أقصى، ومستثنى من النسخ الاحتياطي). ولا تغادر جهازك إلا إذا أرسلتها بنفسك في رسالة دعم.</td>
+                </tr>
+                <tr>
                   <td>رسائل البريد الإلكتروني للدعم</td>
                   <td>فقط إذا تواصلت مع المطوّر</td>
                   <td>تُستخدم للرد على استفسارك ومعالجة المشكلة التي تبلغ عنها فقط.</td>
@@ -942,23 +1022,23 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="ar-typing">
-          <div class="kicker">03 / 19</div>
-          <h2>الكتابة والتوقع الذكي (Smart Next-Word) و28 لغة</h2>
-          <p>يدعم RCKeyboard <strong>28 لغة ونظام كتابة</strong> بالكامل على جهازك، مع محركات متخصصة للصينية (Pinyin)، والفيتنامية (Telex)، والكورية (Hangul)، والتايلاندية، والخميرية، والبورمية، والجورجية، والفارسية (مع المسافة النصية ZWNJ)، والكردية السورانية، وتنويعات العربية، واللغات السيريلية والهندية واللاتينية:</p>
+          <div class="kicker">03 / 20</div>
+          <h2>الكتابة والتوقع الذكي (Smart Next-Word) و29 لغة</h2>
+          <p>يدعم RCKeyboard <strong>29 لغة ونظام كتابة</strong> بالكامل على جهازك، مع محركات متخصصة لليابانية (من الحروف اللاتينية إلى الكانا والكانجي)، والصينية (Pinyin)، والفيتنامية (Telex)، والكورية (Hangul)، والتايلاندية، والخميرية، والبورمية، والجورجية، والفارسية (مع المسافة النصية ZWNJ)، والكردية السورانية، وتنويعات العربية، واللغات السيريلية والهندية واللاتينية:</p>
           <div class="tag-list" aria-label="اللغات المدعومة">
-            <span class="tag">العربية</span><span class="tag">الإنجليزية</span><span class="tag">الفارسية</span><span class="tag">الكردية السورانية</span><span class="tag">الفرنسية</span><span class="tag">الإسبانية</span><span class="tag">الألمانية</span><span class="tag">الإيطالية</span><span class="tag">التركية</span><span class="tag">الروسية</span><span class="tag">الأوكرانية</span><span class="tag">الهولندية</span><span class="tag">البولندية</span><span class="tag">البرتغالية</span><span class="tag">البرتغالية (البرازيل)</span><span class="tag">الإندونيسية</span><span class="tag">الماليزية</span><span class="tag">الفلبينية</span><span class="tag">الفيتنامية (Telex)</span><span class="tag">الهندية</span><span class="tag">البنغالية</span><span class="tag">التايلاندية</span><span class="tag">الصينية (Pinyin)</span><span class="tag">الكورية</span><span class="tag">الجورجية</span><span class="tag">الخميرية</span><span class="tag">البورمية</span><span class="tag">الطاجيكية</span>
+            <span class="tag">العربية</span><span class="tag">الإنجليزية</span><span class="tag">الفارسية</span><span class="tag">الكردية السورانية</span><span class="tag">الفرنسية</span><span class="tag">الإسبانية</span><span class="tag">الألمانية</span><span class="tag">الإيطالية</span><span class="tag">التركية</span><span class="tag">الروسية</span><span class="tag">الأوكرانية</span><span class="tag">الهولندية</span><span class="tag">البولندية</span><span class="tag">البرتغالية</span><span class="tag">البرتغالية (البرازيل)</span><span class="tag">الإندونيسية</span><span class="tag">الماليزية</span><span class="tag">الفلبينية</span><span class="tag">الفيتنامية (Telex)</span><span class="tag">الهندية</span><span class="tag">البنغالية</span><span class="tag">التايلاندية</span><span class="tag">الصينية (Pinyin)</span><span class="tag">الكورية</span><span class="tag">اليابانية</span><span class="tag">الجورجية</span><span class="tag">الخميرية</span><span class="tag">البورمية</span><span class="tag">الطاجيكية</span>
           </div>
           <ul>
             <li><strong>محرك التوقع الذكي على الجهاز:</strong> يدمج نماذج لغوية ثابتة مضغوطة (<code>ngrams.bin</code>) مع ما تتعلمه اللوحة من أسلوب كتابتك محلياً. ولجعل الاقتراحات أدق داخل كل تطبيق، يربط التطبيق سياقات التوقع المتعلَّمة بمعرّف حزمة التطبيق المفتوح (<code>packageName</code>) داخل قاعدة بيانات محلية مشفّرة محدودة الحجم، ولا تغادر جهازك أبداً.</li>
             <li><strong>الحجب الدائم للكلمات المحذوفة:</strong> عند الضغط المطوّل على أي اقتراح وتأكيد حذفه، يُزال من قاعدتك المحلية ويُحجب نهائياً من الاقتراحات الثابتة على جهازك ما لم تكتبه مجدداً بنفسك.</li>
             <li><strong>الكتابة بالسحب والحساب الفوري وبحث الإيموجي:</strong> تعمل الكتابة بالسحب، وحساب المعادلات الفوري (مثل <code>5+5=</code>)، وبحث الإيموجي متعدد اللغات، وتحريك المؤشر عبر زر المسافة محلياً بالكامل في ذاكرة الجهاز.</li>
-            <li><strong>الحقول الحساسة والوضع الخاص (Incognito):</strong> يوقف RCKeyboard التعلّم الشخصي ومزامنة الحافظة في حقول كلمات المرور وبيانات الدفع ووضع التصفح الخاص وأي حقل يطلب <code>IME_FLAG_NO_PERSONALIZED_LEARNING</code>، ويستبعد تلقائياً النصوص التي تحتوي على عناوين بريد أو 4 أرقام متتالية فأكثر من التعلّم.</li>
+            <li><strong>الحقول الحساسة والوضع الخاص (Incognito):</strong> يوقف RCKeyboard التعلّم الشخصي ومزامنة الحافظة في حقول كلمات المرور وبيانات الدفع ووضع التصفح الخاص وأي حقل يطلب <code>IME_FLAG_NO_PERSONALIZED_LEARNING</code>، ولا يتعلّم أبداً الكلمات التي تحتوي على أرقام أو عناوين بريد أو روابط.</li>
           </ul>
           <p><strong>لا نقوم بتسجيل أو جمع أو بيع أو إرسال سجل ضغطات مفاتيحك إلى أي خادم.</strong></p>
         </section>
 
         <section class="section" id="ar-clipboard">
-          <div class="kicker">04 / 19</div>
+          <div class="kicker">04 / 20</div>
           <h2>الحافظة المشفّرة والاختصارات النصية</h2>
           <p>عند تفعيل اقتراحات أو سجل الحافظة، يقرأ RCKeyboard النصوص المؤهلة المنسوخة أثناء نشاط الكيبورد لتسهيل اللصق والتثبيت، مع فحص وسم العناصر الحساسة في Android (مثل كلمات المرور المنسوخة من مديري كلمات المرور على Android 13+) وتجنّب المزامنة في الحقول السرية أو الوضع الخاص.</p>
           <ul>
@@ -969,7 +1049,7 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="ar-media">
-          <div class="kicker">05 / 19</div>
+          <div class="kicker">05 / 20</div>
           <h2>استوديو الملصقات والثيمات وتأثير Liquid Glass</h2>
           <p>يتيح RCKeyboard تخصيص ارتفاع الكيبورد ووضع اليد الواحدة وترتيب المفاتيح وتصميم الأزرار وتأثير الزجاج السائل (Liquid Glass) والأصوات والاهتزاز والخطوط المخصصة وحزم الإيموجي وثيمات ZIP. وتُحفظ النسخ المختارة ومشاريعك في مساحة التخزين الخاصة بالتطبيق على جهازك.</p>
           <ul>
@@ -980,14 +1060,14 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="ar-downloads">
-          <div class="kicker">06 / 19</div>
+          <div class="kicker">06 / 20</div>
           <h2>تنزيل الثيمات وخطوط الإيموجي وحزم اللغات</h2>
-          <p>تأتي حزمتا العربية (<code>ar</code>) والإنجليزية (<code>en</code>) الثنائيتان الموحدتان (القاموس + الإيموجي + نموذج التوقع الذكي) مدمجتين داخل التطبيق للعمل فوراً دون إنترنت. أما بقية الـ 26 لغة وكتالوج متجر الثيمات ومعايناتها وخطوط الإيموجي فتُحمّل عند الطلب عبر HTTPS من <strong>إصدارات ومستودعات GitHub</strong>.</p>
+          <p>تأتي حزمتا العربية (<code>ar</code>) والإنجليزية (<code>en</code>) الثنائيتان الموحدتان (القاموس + الإيموجي + نموذج التوقع الذكي) مدمجتين داخل التطبيق للعمل فوراً دون إنترنت. أما بقية الـ 27 لغة وكتالوج متجر الثيمات ومعايناتها وخطوط الإيموجي فتُحمّل عند الطلب عبر HTTPS من <strong>إصدارات ومستودعات GitHub</strong>.</p>
           <p>عند وجود حزمة لغة قديمة على جهازك لا تحتوي على ملف التوقع الذكي، قد يقوم التطبيق بترقية صامتة لمرة واحدة في الخلفية إلى الإصدار الأحدث مع إبقاء اللغة تعمل أوفلاين. يتلقى مزوّد الاستضافة بيانات الشبكة القياسية فقط (مثل IP ووقت الطلب) وفق سياسة GitHub دون أي بيانات كتابة شخصية.</p>
         </section>
 
         <section class="section" id="ar-seasonal">
-          <div class="kicker">07 / 19</div>
+          <div class="kicker">07 / 20</div>
           <h2>الفعاليات الموسمية والأيقونة الديناميكية الاختيارية</h2>
           <p>يوفر RCKeyboard لمسات موسمية اختيارية للمناسبات مثل الكريسماس ورمضان والعيد والهالوين (تأثيرات بصرية خفيفة على الكيبورد وخيار تبديل أيقونة التطبيق).</p>
           <ul>
@@ -998,15 +1078,30 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="ar-translation">
-          <div class="kicker">08 / 19</div>
+          <div class="kicker">08 / 20</div>
           <h2>الترجمة عبر الإنترنت — إفصاح مهم</h2>
-          <p><strong>الترجمة اختيارية 100% ولا تعمل إلا بطلبك المباشر.</strong> لا تُرسل كتابتك العادية أبداً إلى أي خدمة ترجمة.</p>
-          <p>عند فتح مترجم RCKeyboard وطلب ترجمة نص، يُرسل النص ولغتا المصدر والهدف عبر HTTPS إلى <strong>خدمات ترجمة Google</strong>، مع استخدام <strong>MyMemory</strong> كبديل احتياطي للنصوص القصيرة المؤهلة عند تعذر الخادم الأساسي.</p>
+          <p><strong>الترجمة اختيارية ولا تعمل إلا أثناء فتحك لشريط الترجمة.</strong> لا تُرسل كتابتك العادية أبداً إلى أي خدمة ترجمة.</p>
+          <p>عند فتح مترجم RCKeyboard يُترجم ما تكتبه في خانته مباشرةً: بعد توقفك عن الكتابة بنحو نصف ثانية، أو فور الضغط على زر الترجمة، يُرسل النص واللغتان المختارتان عبر HTTPS إلى <strong>خدمات ترجمة Google</strong>، ثم تُكتب الترجمة في الخانة التي تستخدمها.</p>
+          <p>إغلاق الشريط يوقف ذلك فوراً ويمسح نصه. وتبقى الترجمات الأخيرة في الذاكرة المؤقتة فقط حتى لا يُرسل النص نفسه مرة أخرى، ولا يحفظها RCKeyboard في التخزين. ولا يتوفر المترجم في حقول كلمات المرور وبطاقات الدفع.</p>
           <div class="callout warn"><strong>تجنّب ترجمة المعلومات السرية:</strong> أي بيانات شخصية تكتبها أو تلصقها داخل مربع الترجمة (كالأسماء أو البريد الإلكتروني أو أرقام الهاتف أو الرسائل الخاصة) تنتقل إلى مزوّد الترجمة الخارجي وتخضع لسياسة خصوصيته ومدد احتفاظه. لا تُدخل كلمات المرور أو البيانات البنكية أو الأسرار في الترجمة عبر الإنترنت.</div>
         </section>
 
+        <section class="section" id="ar-voice">
+          <div class="kicker">09 / 20</div>
+          <h2>الكتابة بالصوت والميكروفون — إفصاح مهم</h2>
+          <p><strong>الكتابة بالصوت اختيارية ولا تعمل في الخلفية أبداً.</strong> تبدأ فقط عند الضغط على زر الميكروفون، ويطلب Android إذنك في المرة الأولى. ويعمل RCKeyboard بالكامل بدونها.</p>
+          <ul>
+            <li><strong>من الذي يستمع:</strong> يطلب RCKeyboard من <strong>خدمة التعرّف على الكلام المثبّتة في هاتفك</strong> أن تستمع، مثل Speech Services by Google. وإذا لم تتوفر الخدمة الافتراضية فقد يستخدم خدمة كلام أخرى مثبّتة في هاتفك، أو أداة التعرّف التي تعمل على الجهاز في Android، أو شاشة الكلام الخاصة بالنظام.</li>
+            <li><strong>ما الذي يستلمه RCKeyboard:</strong> النص الناتج، ومستوى تقريبي للصوت لتحريك الموجة، ورموز الأخطاء. <strong>لا يستلم RCKeyboard صوتك ولا يسجّله ولا يخزّنه ولا يرفعه</strong>، ولا يحفظ النص المُملى ولا يتعلّم منه كلمات.</li>
+            <li><strong>أين يُعالَج الصوت:</strong> يعتمد ذلك على خدمة الكلام في هاتفك وإعداداتها. فقد تعمل على الجهاز، أو <strong>ترسل الصوت إلى خوادم مزوّدها</strong> (مثل Google) وفق سياسة خصوصيته. كما يمرّر لها RCKeyboard اللغة المختارة.</li>
+            <li><strong>متى تتوقف:</strong> عند الضغط على الميكروفون مرة أخرى، أو مغادرة صفحة الصوت، أو إغلاق الكيبورد، أو الانتقال إلى خانة أخرى، أو عند الصمت.</li>
+            <li><strong>أين تُمنع:</strong> لا تُفتح الكتابة بالصوت في حقول كلمات المرور وبطاقات الدفع.</li>
+            <li><strong>تحكّمك:</strong> يمكنك سحب إذن الميكروفون في أي وقت من إعدادات Android ← التطبيقات ← RCKeyboard ← الأذونات.</li>
+          </ul>
+        </section>
+
         <section class="section" id="ar-ads">
-          <div class="kicker">09 / 19</div>
+          <div class="kicker">10 / 20</div>
           <h2>الإعلانات (في الإعدادات ومتجر الثيمات فقط)</h2>
           <div class="callout good"><strong>صفر إعلانات أثناء الكتابة:</strong> لا يعرض RCKeyboard أي إعلانات مطلقاً داخل نافذة لوحة المفاتيح أو شريط الاقتراحات.</div>
           <p>لدعم استمرار تطوير التطبيق مجاناً، يستخدم RCKeyboard مكتبة <strong>Google Mobile Ads (AdMob)</strong> حصراً داخل واجهة التطبيق المصاحبة للمستخدمين المجانيين:</p>
@@ -1019,54 +1114,56 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="ar-premium">
-          <div class="kicker">10 / 19</div>
+          <div class="kicker">11 / 20</div>
           <h2>اشتراكات Premium وفوترة Google Play والتحديثات</h2>
           <p>تُدار اشتراكات واستحقاقات Premium حصراً عبر <strong>Google Play Billing</strong>. يتحقق التطبيق من حالة الاشتراك ومعرّف المنتج لتفعيل الميزات وإزالة الإعلانات. وتُعالج بيانات الدفع والبطاقات والتجديد والإلغاء والاسترداد بالكامل لدى Google Play — ولا يطّلع RCKeyboard مطلقاً على رقم بطاقتك أو رمز CVV.</p>
           <p>كما يستخدم التطبيق <strong>Google Play In-App Updates</strong> (لإشعارك بالتحديثات الجديدة) و<strong>Google Play In-App Review</strong> (لإتاحة تقييم التطبيق اختيارياً)، ويعملان عبر خدمات Google Play وفق سياسة Google.</p>
         </section>
 
         <section class="section" id="ar-system">
-          <div class="kicker">11 / 19</div>
-          <h2>مدقق إملاء Android والإدخال الصوتي والتطبيقات الأخرى</h2>
+          <div class="kicker">12 / 20</div>
+          <h2>مدقق إملاء Android وخدمة الكلام والتطبيقات الأخرى</h2>
           <ul>
             <li><strong>مدقق الإملاء الاحتياطي:</strong> عندما لا يجد قاموس RCKeyboard المحلي تصحيحاً موثوقاً، قد يستشير خدمة التدقيق الإملائي المضبوطة في نظام Android لتلك الكلمة؛ وتعتمد المعالجة المحلية أو السحابية على المزوّد الذي اخترته في إعدادات جهازك.</li>
-            <li><strong>زر الميكروفون (الإدخال الصوتي):</strong> ينقل التركيز إلى وسيلة الإدخال الصوتي المثبّتة على جهازك (مثل Google Voice Typing) أو يفتح قائمة اختيار لوحات المفاتيح. <strong>لا يسجل RCKeyboard الصوت مطلقاً</strong> ولا يطلب صلاحية <code>RECORD_AUDIO</code>.</li>
+            <li><strong>خدمة التعرّف على الكلام:</strong> يستخدم زر الميكروفون خدمة الكلام في هاتفك كما هو موضح في قسم <a href="#ar-voice">الكتابة بالصوت والميكروفون</a>.</li>
             <li><strong>الروابط والمشاركة:</strong> فتح الروابط (قناة تيليجرام، Google Play، البريد) أو مشاركة الثيمات والملصقات يسلّم المحتوى للتطبيق المستقبِل وفق سياسته.</li>
           </ul>
         </section>
 
         <section class="section" id="ar-permissions">
-          <div class="kicker">12 / 19</div>
+          <div class="kicker">13 / 20</div>
           <h2>صلاحيات Android وبنية التطبيق</h2>
           <p>تقتصر الصلاحيات المعلنة مباشرةً في ملف <code>AndroidManifest.xml</code> الخاص بالتطبيق على الوظائف الموضحة هنا (وقد تدمج المكتبات القياسية مثل AdMob وWorkManager وPlay Services صلاحياتها التقنية المعتادة عند البناء):</p>
           <ul>
             <li><code>INTERNET</code> و<code>ACCESS_NETWORK_STATE</code> — للترجمة الاختيارية، وتنزيل الثيمات وحزم اللغات والفعاليات الموسمية، وفوترة Google Play، وإعلانات AdMob داخل الإعدادات والمتجر.</li>
+            <li><code>RECORD_AUDIO</code> (الميكروفون) — تُطلب عند أول استخدام للكتابة بالصوت فقط، حتى تستمع خدمة الكلام في هاتفك لصالح RCKeyboard. وهي اختيارية ولا تُستخدم في الخلفية أبداً.</li>
             <li><code>com.google.android.gms.permission.AD_ID</code> — لتمكين خدمات إعلانات Google من الوصول إلى معرّف الإعلانات وفق إعدادات الخصوصية في جهازك.</li>
             <li><code>com.android.vending.BILLING</code> — لشراء والتحقق من اشتراكات Premium عبر Google Play.</li>
             <li><code>VIBRATE</code> — لتوفير الاهتزاز اللمسي الاختياري عند الضغط على المفاتيح.</li>
             <li><code>BIND_INPUT_METHOD</code> (على <code>RCInputMethodService</code>) — حماية Android القياسية التي تضمن ربط النظام فقط بخدمة الكيبورد.</li>
-            <li><code>&lt;queries&gt;</code> لـ <code>InputMethod</code> و<code>RECOGNIZE_SPEECH</code> — لاكتشاف خدمات الإدخال الصوتي ولوحات المفاتيح للتبديل السلس، ولا تمنح أي صلاحية لتسجيل الصوت.</li>
+            <li><code>&lt;queries&gt;</code> لـ <code>InputMethod</code> و<code>RecognitionService</code> و<code>RECOGNIZE_SPEECH</code> — لمعرفة لوحات المفاتيح وخدمات الكلام المثبّتة في هاتفك، ولا تمنح وحدها أي وصول إلى الميكروفون.</li>
             <li><code>FileProvider</code> — لمشاركة آمنة ومحصورة للملصقات والملفات المُصدَّرة عند اختيارك مشاركتها.</li>
             <li>مستقبِل داخلي <code>MY_PACKAGE_REPLACED</code> — لتنظيف أيقونات اللانشر الموسمية بعد تحديث التطبيق لمنع ظهور أيقونتين.</li>
           </ul>
-          <div class="callout"><strong>صلاحيات لا يطلبها RCKeyboard:</strong> لا يُعلن ملف التطبيق صلاحيات <code>RECORD_AUDIO</code> أو <code>READ_CONTACTS</code> أو <code>GET_ACCOUNTS</code> أو <code>READ_SMS</code> أو <code>ACCESS_FINE_LOCATION</code> أو <code>ACCESS_COARSE_LOCATION</code>.</div>
+          <div class="callout"><strong>صلاحيات لا يطلبها RCKeyboard:</strong> لا يُعلن ملف التطبيق صلاحيات <code>READ_CONTACTS</code> أو <code>GET_ACCOUNTS</code> أو <code>READ_SMS</code> أو <code>ACCESS_FINE_LOCATION</code> أو <code>ACCESS_COARSE_LOCATION</code>.</div>
         </section>
 
         <section class="section" id="ar-sharing">
-          <div class="kicker">13 / 19</div>
+          <div class="kicker">14 / 20</div>
           <h2>الجهات الخارجية وأغراض المشاركة</h2>
           <p><strong>لا نبيع</strong> رسائلك المكتوبة أو قاموسك الشخصي أو سجل حافظتك. تشمل الجهات الخارجية التي قد تتلقى بيانات عند استخدام ميزاتها فقط:</p>
           <ul>
             <li><strong>Google Mobile Ads (AdMob):</strong> عرض وقياس الإعلانات ومنع الاحتيال داخل الإعدادات والمتجر (للإصدار المجاني فقط).</li>
             <li><strong>خدمات Google Play (الفوترة والتحديثات والتقييم وML Kit):</strong> إدارة الاشتراكات والتحديثات والتقييم ونموذج إزالة الخلفية على الجهاز.</li>
-            <li><strong>خدمات ترجمة Google وMyMemory:</strong> النصوص التي تطلب ترجمتها صراحةً فقط.</li>
+            <li><strong>خدمات ترجمة Google:</strong> النص الذي تكتبه في شريط الترجمة فقط.</li>
             <li><strong>GitHub / GitHub Pages / jsDelivr:</strong> استضافة الثيمات وخطوط الإيموجي وحزم اللغات وجدول الفعاليات (سجلات HTTP القياسية فقط).</li>
-            <li><strong>تطبيقات الصوت والتدقيق والبريد والمشاركة على جهازك:</strong> عند استدعائها بواسطتك فقط.</li>
+            <li><strong>خدمة التعرّف على الكلام في هاتفك:</strong> كلامك واللغة المختارة، فقط أثناء استماع الكتابة بالصوت.</li>
+            <li><strong>تطبيقات التدقيق الإملائي والبريد والمشاركة على جهازك:</strong> الكلمة التي يجري تدقيقها، أو المحتوى الذي تختار إرساله.</li>
           </ul>
         </section>
 
         <section class="section" id="ar-security">
-          <div class="kicker">14 / 19</div>
+          <div class="kicker">15 / 20</div>
           <h2>التخزين والتشفير والاحتفاظ والأمان</h2>
           <ul>
             <li><strong>التشفير المحلي:</strong> يشفّر RCKeyboard قاعدة بيانات Room المحلية (الكلمات المتعلَّمة وسياقات التوقع وسجل الحافظة والاختصارات) عبر <strong>SQLCipher</strong> مع مفاتيح AES مُدارة بواسطة <strong>Android Keystore</strong>، بالإضافة لطبقة تشفير AES مخصصة لعناصر الحافظة.</li>
@@ -1077,10 +1174,11 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="ar-controls">
-          <div class="kicker">15 / 19</div>
+          <div class="kicker">16 / 20</div>
           <h2>خياراتك وأدوات التحكم وطلبات الحذف</h2>
           <ul>
             <li><strong>إعدادات الخصوصية داخل التطبيق:</strong> يمكنك تشغيل أو إيقاف الاقتراحات والتصحيح التلقائي وإيموجي الاقتراحات وسجل الحافظة والحذف التلقائي والتأثيرات الموسمية والأيقونة الموسمية بشكل مستقل من الإعدادات.</li>
+            <li><strong>الميكروفون:</strong> الكتابة بالصوت متوقفة حتى تسمح بها، ويمكنك سحب الإذن في أي وقت من إعدادات Android ← التطبيقات ← RCKeyboard ← الأذونات. وتُدار أي بيانات صوتية لدى مزوّد خدمة الكلام من إعداداته، مثل حسابك في Google.</li>
             <li><strong>حذف عناصر فردية:</strong> اضغط مطوّلاً على أي كلمة مقترحة لحذفها وحجبها نهائياً، أو أدر القاموس الشخصي والاختصارات والحافظة والملصقات مباشرةً من التطبيق.</li>
             <li><strong>التحكم بالإعلانات:</strong> يمكنك إدارة أو إعادة تعيين معرّف إعلانات Android وإيقاف تخصيص الإعلانات من إعدادات Android ← Google ← الإعلانات (أو الاشتراك في Premium لتجربة خالية من الإعلانات).</li>
             <li><strong>الحذف المحلي الكامل:</strong> امسح بيانات RCKeyboard من إعدادات Android أو احذف التطبيق لمحو كافة البيانات المخزنة محلياً. (تتطلب الملفات المُصدَّرة يدوياً أو الرسائل المُرسلة لتطبيقات أخرى حذفاً منفصلاً).</li>
@@ -1089,21 +1187,21 @@ tr:last-child td{border-bottom:none}
         </section>
 
         <section class="section" id="ar-children">
-          <div class="kicker">16 / 19</div>
+          <div class="kicker">17 / 20</div>
           <h2>الأطفال والمعلومات الحساسة</h2>
-          <p>تطبيق RCKeyboard أداة كتابة عامة لنظام Android وليس موجّهاً خصيصاً للأطفال دون 13 عاماً (أو سن الموافقة الرقمية في بلدك). يُنصح لأولياء الأمور بمراجعة إعدادات حساب Android/Google وتجنّب إدخال البيانات الشخصية أو المالية أو الطبية أو السرية في خدمة الترجمة الاختيارية.</p>
+          <p>تطبيق RCKeyboard أداة كتابة عامة لنظام Android وليس موجّهاً خصيصاً للأطفال دون 13 عاماً (أو سن الموافقة الرقمية في بلدك). يُنصح لأولياء الأمور بمراجعة إعدادات حساب Android/Google وتجنّب إدخال البيانات الشخصية أو المالية أو الطبية أو السرية في الترجمة أو الكتابة بالصوت الاختياريتين.</p>
         </section>
 
         <section class="section" id="ar-changes">
-          <div class="kicker">17 / 19</div>
+          <div class="kicker">18 / 20</div>
           <h2>تعديلات هذه السياسة وأمان البيانات في Google Play</h2>
           <p>قد نحدّث سياسة الخصوصية هذه مع تطور ميزات التطبيق أو المكتبات الخارجية أو المتطلبات القانونية، وتُعرض التحديثات الجوهرية في هذه الصفحة مع تحديث تاريخ المراجعة ورقم الإصدار. كما يُحدّث نموذج «أمان البيانات» في Google Play بما يتطابق مع هذه السياسة وإفصاحات المكتبات المدمجة.</p>
         </section>
 
         <section class="section" id="ar-licenses">
-          <div class="kicker">18 / 19</div>
+          <div class="kicker">19 / 20</div>
           <h2>بيانات اللغات وتراخيص المصدر المفتوح</h2>
-          <p>تُبنى قواميس RCKeyboard المحلية للـ 28 لغة ونماذج التوقع الذكي للكلمة التالية (<code>ngrams.bin</code>) ووسوم الإيموجي متعددة اللغات من المصادر الموثوقة مفتوحة الترخيص التالية:</p>
+          <p>تُبنى قواميس RCKeyboard المحلية للـ 29 لغة ونماذج التوقع الذكي للكلمة التالية (<code>ngrams.bin</code>) ووسوم الإيموجي متعددة اللغات من المصادر الموثوقة مفتوحة الترخيص التالية:</p>
           <div class="table-wrap">
             <table>
               <thead>
@@ -1112,7 +1210,7 @@ tr:last-child td{border-bottom:none}
               <tbody>
                 <tr>
                   <td>تردد الكلمات وبيانات السياق (n-grams)</td>
-                  <td><a href="https://www.wikipedia.org/" rel="noopener noreferrer" target="_blank">مساهمو ويكيبيديا / ويكيميديا</a></td>
+                  <td><a href="https://www.wikipedia.org/" rel="noopener noreferrer" target="_blank">مساهمو ويكيبيديا / ويكيميديا</a> (بما فيها <a href="https://arz.wikipedia.org/" rel="noopener noreferrer" target="_blank">ويكيبيديا المصرية</a>)</td>
                   <td><a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener noreferrer" target="_blank">CC BY-SA 4.0</a></td>
                 </tr>
                 <tr>
@@ -1124,6 +1222,11 @@ tr:last-child td{border-bottom:none}
                   <td>وسوم وكلمات الإيموجي متعددة اللغات</td>
                   <td><a href="https://github.com/unicode-org/cldr-json" rel="noopener noreferrer" target="_blank">Unicode CLDR (Unicode, Inc.)</a></td>
                   <td><a href="https://www.unicode.org/license.txt" rel="noopener noreferrer" target="_blank">Unicode License v3</a></td>
+                </tr>
+                <tr>
+                  <td>قاموس التحويل الياباني من الكانا إلى الكانجي (<code>ja_kana_kanji.txt</code>)</td>
+                  <td><a href="https://github.com/google/mozc" rel="noopener noreferrer" target="_blank">Google Mozc</a></td>
+                  <td><a href="https://opensource.org/licenses/BSD-3-Clause" rel="noopener noreferrer" target="_blank">BSD-3-Clause</a></td>
                 </tr>
                 <tr>
                   <td>قاموس تقسيم الكلمات التايلاندية (<code>words_th.txt</code>)</td>
@@ -1139,15 +1242,43 @@ tr:last-child td{border-bottom:none}
             </table>
           </div>
           <p>وفق شروط <strong>CC BY-SA 4.0 (ShareAlike)</strong>، تتوفر حزم اللغات الثنائية المبنية (<code>rckeyboard-&lt;lang&gt;.pack</code>) وبيانات الفهرس المشتقة من ترددات ويكيبيديا للعامة عبر <a href="https://github.com/OmarShawkey13/keyboard/releases/tag/language_packs" rel="noopener noreferrer" target="_blank">إصدارات GitHub (language_packs)</a>.</p>
+          <details class="license"><summary>نص ترخيص Google Mozc ‏(BSD-3-Clause)</summary><pre dir="ltr" lang="en">Copyright 2010-2026, Google Inc.
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are
+met:
+
+    * Redistributions of source code must retain the above copyright
+notice, this list of conditions and the following disclaimer.
+    * Redistributions in binary form must reproduce the above
+copyright notice, this list of conditions and the following disclaimer
+in the documentation and/or other materials provided with the
+distribution.
+    * Neither the name of Google Inc. nor the names of its
+contributors may be used to endorse or promote products derived from
+this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS
+"AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR
+A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT
+OWNER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT
+LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE,
+DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY
+THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.</pre></details>
         </section>
 
         <section class="section" id="ar-contact">
-          <div class="kicker">19 / 19</div>
+          <div class="kicker">20 / 20</div>
           <h2>المطوّر ووسائل التواصل</h2>
           <p><strong>التطبيق:</strong> RCKeyboard لأندرويد (<code>rc.keyboard</code>)</p>
           <p><strong>المطوّر:</strong> Omar Shawkey</p>
           <p><strong>البريد الإلكتروني للخصوصية والدعم:</strong> <a href="mailto:omar.mohamed.flutter@gmail.com">omar.mohamed.flutter@gmail.com</a></p>
-          <p><strong>روابط خصوصية الجهات الخارجية:</strong> <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">سياسة Google</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">تقنيات إعلانات Google</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer" target="_blank">خصوصية GitHub</a> · <a href="https://mymemory.translated.net/" rel="noopener noreferrer" target="_blank">MyMemory</a></p>
+          <p><strong>روابط خصوصية الجهات الخارجية:</strong> <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">سياسة Google</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">تقنيات إعلانات Google</a> · <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener noreferrer" target="_blank">خصوصية GitHub</a></p>
         </section>
       </main>
     </div>
@@ -1167,14 +1298,14 @@ tr:last-child td{border-bottom:none}
       brandSub: '/ Privacy',
       eyebrow: 'Privacy · Security · Transparency',
       title: 'Privacy Policy',
-      subtitle: 'A complete, plain-language explanation of how RCKeyboard handles your typing, Smart Next-Word predictions, encrypted clipboard, customization, 28 language packs, seasonal events, online translation, ads, subscriptions, and open-source data licenses.',
-      date: 'Updated December 29, 2026',
+      subtitle: 'A complete, plain-language explanation of how RCKeyboard handles your typing, Smart Next-Word predictions, encrypted clipboard, customization, 29 language packs, voice typing, seasonal events, online translation, ads, subscriptions, and open-source data licenses.',
+      date: 'Updated December 30, 2026',
       h1t: 'On-device & encrypted',
       h1c: 'Typing, Smart Next-Word, clipboard, and shortcuts run locally with SQLCipher & Android Keystore encryption.',
       h2t: 'Zero ads while typing',
       h2c: 'AdMob ads appear only in Settings & Theme Store for free users — never inside the keyboard window.',
       h3t: 'Optional online features',
-      h3c: 'Translation, theme/language downloads, seasonal config, and Play Billing connect over HTTPS only.',
+      h3c: 'Voice typing uses your phone’s speech service. Translation, downloads, seasonal config, and Play Billing use HTTPS only.',
       h4t: 'No keystroke telemetry',
       h4c: 'No third-party analytics or crash-reporting SDKs. Respects password fields and incognito mode.',
       footerContact: 'Privacy & Support: <a href="mailto:omar.mohamed.flutter@gmail.com">omar.mohamed.flutter@gmail.com</a>',
@@ -1185,14 +1316,14 @@ tr:last-child td{border-bottom:none}
       brandSub: '/ الخصوصية',
       eyebrow: 'الخصوصية · الأمان · الشفافية',
       title: 'سياسة الخصوصية',
-      subtitle: 'شرح كامل وواضح لكيفية تعامل RCKeyboard مع الكتابة والتوقع الذكي للكلمة التالية والحافظة المشفّرة والتخصيص وحزم اللغات الـ 28 والفعاليات الموسمية والترجمة والإعلانات والاشتراكات وتراخيص المصادر المفتوحة.',
-      date: 'آخر تحديث: 29 ديسمبر 2026',
+      subtitle: 'شرح كامل وواضح لكيفية تعامل RCKeyboard مع الكتابة والتوقع الذكي للكلمة التالية والحافظة المشفّرة والتخصيص وحزم اللغات الـ 29 والكتابة بالصوت والفعاليات الموسمية والترجمة والإعلانات والاشتراكات وتراخيص المصادر المفتوحة.',
+      date: 'آخر تحديث: 30 ديسمبر 2026',
       h1t: 'محلي ومشفّر بالكامل',
       h1c: 'الكتابة والتوقع الذكي والحافظة والاختصارات تعمل على جهازك بتشفير SQLCipher وAndroid Keystore.',
       h2t: 'صفر إعلانات أثناء الكتابة',
       h2c: 'إعلانات AdMob تظهر في الإعدادات والمتجر للمجاني فقط — ولا تظهر أبداً داخل الكيبورد.',
       h3t: 'ميزات متصلة اختيارية',
-      h3c: 'الترجمة وتنزيل الثيمات واللغات والفعاليات وفوترة Google Play تعمل عبر HTTPS فقط.',
+      h3c: 'الكتابة بالصوت تستخدم خدمة التعرّف على الكلام في هاتفك، والترجمة والتنزيلات والفعاليات وفوترة Google Play تعمل عبر HTTPS فقط.',
       h4t: 'بدون تتبع لضغطات المفاتيح',
       h4c: 'بدون مكتبات تحليلات أو أعطال خارجية، مع احترام حقول كلمات المرور والوضع الخاص.',
       footerContact: 'الخصوصية والدعم: <a href="mailto:omar.mohamed.flutter@gmail.com">omar.mohamed.flutter@gmail.com</a>',
