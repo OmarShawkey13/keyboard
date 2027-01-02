@@ -1,5 +1,165 @@
 [
     {
+        "id": "pharaoh_lapis",
+        "name": "Pharaoh Lapis",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/pharaoh_lapis.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/pharaoh_lapis.zip",
+        "isPremium": true
+    },
+    {
+        "id": "emerald_crown",
+        "name": "Emerald Crown",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/emerald_crown.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/emerald_crown.zip",
+        "isPremium": true
+    },
+    {
+        "id": "magma_core",
+        "name": "Magma Core",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/magma_core.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/magma_core.zip",
+        "isPremium": true
+    },
+    {
+        "id": "rose_obsidian",
+        "name": "Rose Obsidian",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/rose_obsidian.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/rose_obsidian.zip",
+        "isPremium": true
+    },
+    {
+        "id": "blue_porcelain",
+        "name": "Blue Porcelain",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/blue_porcelain.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/blue_porcelain.zip",
+        "isPremium": true
+    },
+    {
+        "id": "titan_carbon",
+        "name": "Titan Carbon",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/titan_carbon.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/titan_carbon.zip",
+        "isPremium": true
+    },
+    {
+        "id": "retro_keycaps",
+        "name": "Retro Keycaps",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/retro_keycaps.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/retro_keycaps.zip",
+        "isPremium": true
+    },
+    {
+        "id": "pearl_couture",
+        "name": "Pearl Couture",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/pearl_couture.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/pearl_couture.zip",
+        "isPremium": true
+    },
+    {
+        "id": "holo_chrome",
+        "name": "Holo Chrome",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/holo_chrome.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/holo_chrome.zip",
+        "isPremium": true
+    },
+    {
+        "id": "walnut_studio",
+        "name": "Walnut Studio",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/walnut_studio.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/walnut_studio.zip",
+        "isPremium": true
+    },
+    {
+        "id": "aurora_veil",
+        "name": "Aurora Veil",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/aurora_veil.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/aurora_veil.zip",
+        "isPremium": true
+    },
+    {
+        "id": "deep_current",
+        "name": "Deep Current",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/deep_current.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/deep_current.zip",
+        "isPremium": true
+    },
+    {
+        "id": "neon_horizon",
+        "name": "Neon Horizon",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/neon_horizon.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/neon_horizon.zip",
+        "isPremium": true
+    },
+    {
+        "id": "cosmic_dust",
+        "name": "Cosmic Dust",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/cosmic_dust.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/cosmic_dust.zip",
+        "isPremium": true
+    },
+    {
+        "id": "midnight_gold",
+        "name": "Midnight Gold",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/midnight_gold.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/midnight_gold.zip",
+        "isPremium": true
+    },
+    {
+        "id": "andalus_night",
+        "name": "Andalus Night",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/andalus_night.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/andalus_night.zip",
+        "isPremium": true
+    },
+    {
+        "id": "desert_dusk",
+        "name": "Desert Dusk",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/desert_dusk.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/desert_dusk.zip",
+        "isPremium": false
+    },
+    {
+        "id": "sakura_mist",
+        "name": "Sakura Mist",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/sakura_mist.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/sakura_mist.zip",
+        "isPremium": false
+    },
+    {
+        "id": "lavender_clay",
+        "name": "Lavender Clay",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/lavender_clay.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/lavender_clay.zip",
+        "isPremium": false
+    },
+    {
+        "id": "matcha_paper",
+        "name": "Matcha Paper",
+        "author": "Omar Shawkey",
+        "previewUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/images/matcha_paper.png",
+        "downloadUrl": "https://raw.githubusercontent.com/OmarShawkey13/keyboard/main/themes/matcha_paper.zip",
+        "isPremium": false
+    },
+    {
         "id": "christmas_snowman_liquid_glass",
         "name": "Christmas Snowman Liquid Glass",
         "author": "Elsayed Khater",
